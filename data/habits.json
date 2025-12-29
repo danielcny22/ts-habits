@@ -1,0 +1,21 @@
+{
+  "habits": [
+    {
+      "name": "Drink Water",
+      "createdAt": "2025-12-29"
+    },
+    {
+      "name": "Make Money",
+      "createdAt": "2025-12-29"
+    },
+    {
+      "name": "gym",
+      "createdAt": "2025-12-29"
+    },
+    {
+      "name": "water",
+      "createdAt": "2025-12-29"
+    }
+  ],
+  "completions": {}
+}
